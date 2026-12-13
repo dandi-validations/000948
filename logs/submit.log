@@ -1,0 +1,862 @@
+INFO:    Downloading oras image
+[INFO] Copying local file /home/runner/.cache/dandi-validations/images/dandi-validation_d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1.sif to /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image 
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 2)
+  save (ok: 1)
+add(ok): code/envs/dandi-validation/image (file)
+add(ok): .datalad/config (file)
+save(ok): . (dataset)
+containers_add(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/code/envs/dandi-validation/image (file)
+action summary:
+  add (ok: 2)
+  containers_add (ok: 1)
+  save (ok: 1)
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+INFO:    Cleaning up image...
+2026-12-13T04:05:24+0000 [INFO    ] con-duct: python-dotenv not installed, skipping .env file loading
+2026-12-13T04:05:24+0000 [INFO    ] con-duct: duct 0.23.0 is executing "datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000948 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000948 --output ./derivatives bash './code/run.sh' '.' '000948' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000948/draft/dandiset.yaml?versionId=BD1R7jpEyReoDwXj_dBty_r9BYLjwBZK'"...
+2026-12-13T04:05:24+0000 [INFO    ] con-duct: Log files will be written to ./logs/duct_
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+=== dandi-validation image ===
+{
+  "validator_versions": {
+    "dandi": "0.82.0+28.gbec91fa4",
+    "dandischema": "0.14.0",
+    "nwbinspector": "0.7.2",
+    "pynwb": "4.2.0",
+    "hdmf": "6.2.0",
+    "bids-validator-deno": "3.1.1"
+  },
+  "tool_versions": {
+    "datalad": "1.8.0",
+    "datalad-container": "1.2.6",
+    "datalad-fuse": "0.7.0+14.ge480cd8",
+    "remfile": "0.1.15",
+    "con-duct": "0.23.0",
+    "bidsschematools": "1.2.7"
+  },
+  "git": "git version 2.56.0",
+  "git_annex": "10.20260717-g0c917920c80ab1e8cc3d8f5886537708949e1659"
+}
+=== Minting the DataLad dataset of Dandiset 000948 from its S3 manifest ===
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-10_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140513-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140520-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140520-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140521-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140521-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140521-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-8_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140604-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140604-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140604-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140605-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140605-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-9_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140627-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140627-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140627-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140707-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140707-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140710-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140710-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140710-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140723-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140723-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140721-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140731-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140813-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140813-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140828-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140903-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140909-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140909-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-141111-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140815-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140813-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140815-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140828-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140815-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140731-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140731-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161122-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161129-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161123-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161123-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161118-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161114-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161118-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161114-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161117-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161117-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170105-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161129-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170109-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170112-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161118-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161121-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170109-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161121-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161122-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161122-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161128-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170113-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161128-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161228-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161228-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170104-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170112-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170104-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170111-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170105-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170113-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170106-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170106-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170113-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170123-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-150318-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161219-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-150325-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-150303-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-150311-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-150323-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161219-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161220-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161219-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161227-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-150324-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161222-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161227-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161223-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170126-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161223-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170126-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-161220-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170127-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170127-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170124-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170126-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170201-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170201-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170127-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170202-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170202-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170201-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170203-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170203-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170131-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170206-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170203-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170208-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170208-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170207-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170207-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170215-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170206-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170215-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170208-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170224-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170222-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170222-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170224-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170217-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170224-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170227-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170227-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170301-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170227-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170301-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170301-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170302-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170302-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170302-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170306-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170308-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170308-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170308-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170310-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170310-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170310-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170313-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-170313-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160615-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160616-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160615-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160616-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160617-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160617-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160617-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160621-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160621-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160621-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160622-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160622-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160622-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160624-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160624-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160628-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160627-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160627-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160627-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160628-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160629-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160629-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160629-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160701-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160701-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160701-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160705-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160705-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160705-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160706-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160706-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160706-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160707-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160707-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160707-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160713-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160713-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160713-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190122-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190124-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190122-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190118-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190125-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190125-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190128-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190124-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190129-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190128-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190130-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190131-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190130-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190131-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-190117-11_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160817-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170317-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170321-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170321-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170317-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170321-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170324-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170322-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170324-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170324-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170404-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170322-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170322-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170515-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170404-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170515-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-7_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170518-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170518-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-6_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170525-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170525-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170526-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170526-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170526-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170531-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170531-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170615-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170615-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170615-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170616-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170616-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170620-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170620-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170623-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170623-5_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170623-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170620-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-170616-3_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Gaia/sub-Gaia_ses-post-MPTP-G-150311-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-4_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-181022-2_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-181023-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-181024-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-181018-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-181026-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-181016-1_ecephys.nwb (file) [registered URL]
+fromkey(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0/sourcedata/000948/sub-Isis/sub-Isis_ses-post-MPTP-I-181019-2_ecephys.nwb (file) [registered URL]
+action summary:
+  fromkey (ok: 376)
+Registered 376 of 376 files with their S3 URLs (none downloaded).
+=== Validating Dandiset 000948 (--missing-file-content=stream, -J 8) ===
+2026-12-13 04:05:33,909 [    INFO] Validating 376 files
+2026-12-13 04:05:45,229 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:45,365 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:45,674 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:45,731 [    INFO] [1/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170615-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:45,739 [    INFO] [2/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170322-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:45,774 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:45,857 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:45,888 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:45,931 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:46,054 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 04:05:46,094 [    INFO] [3/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:46,211 [    INFO] [4/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:46,307 [    INFO] [5/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160615-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:46,350 [    INFO] [6/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170321-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:46,352 [    INFO] [7/376] sub-Isis/sub-Isis_ses-post-MPTP-I-181018-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:46,436 [    INFO] [8/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:46,967 [    INFO] [9/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:47,304 [    INFO] [10/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160706-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:47,440 [    INFO] [11/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170526-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:47,592 [    INFO] [12/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:47,643 [    INFO] [13/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:47,790 [    INFO] [14/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160617-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:47,953 [    INFO] [15/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160617-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:47,975 [    INFO] [16/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170515-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:48,325 [    INFO] [17/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160627-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:48,606 [    INFO] [18/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170623-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:48,828 [    INFO] [19/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:48,892 [    INFO] [20/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:49,076 [    INFO] [21/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160713-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:49,226 [    INFO] [22/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190125-6_ecephys.nwb: 2 issues
+2026-12-13 04:05:49,332 [    INFO] [23/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:49,452 [    INFO] [24/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:49,606 [    INFO] [25/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:49,962 [    INFO] [26/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170321-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:50,252 [    INFO] [27/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190125-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:50,342 [    INFO] [28/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160817-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:50,454 [    INFO] [29/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:50,512 [    INFO] [30/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170515-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:50,636 [    INFO] [31/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:50,964 [    INFO] [32/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:50,972 [    INFO] [33/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:51,284 [    INFO] [34/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:51,564 [    INFO] [35/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170623-5_ecephys.nwb: 2 issues
+2026-12-13 04:05:51,679 [    INFO] [36/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170620-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:51,776 [    INFO] [37/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170518-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:51,963 [    INFO] [38/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:52,044 [    INFO] [39/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:52,341 [    INFO] [40/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160707-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:52,465 [    INFO] [41/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170531-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:52,601 [    INFO] [42/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190131-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:52,999 [    INFO] [43/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170526-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:53,068 [    INFO] [44/376] sub-Isis/sub-Isis_ses-post-MPTP-I-181019-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:53,218 [    INFO] [45/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-6_ecephys.nwb: 2 issues
+2026-12-13 04:05:53,327 [    INFO] [46/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160622-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:53,534 [    INFO] [47/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190130-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:53,717 [    INFO] [48/376] sub-Isis/sub-Isis_ses-post-MPTP-I-181023-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:53,861 [    INFO] [49/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160616-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:54,012 [    INFO] [50/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-5_ecephys.nwb: 2 issues
+2026-12-13 04:05:54,419 [    INFO] [51/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190117-11_ecephys.nwb: 2 issues
+2026-12-13 04:05:54,531 [    INFO] [52/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-5_ecephys.nwb: 2 issues
+2026-12-13 04:05:54,585 [    INFO] [53/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:54,689 [    INFO] [54/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160707-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:54,909 [    INFO] [55/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160706-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:55,063 [    INFO] [56/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-5_ecephys.nwb: 2 issues
+2026-12-13 04:05:55,229 [    INFO] [57/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190128-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:55,420 [    INFO] [58/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:55,834 [    INFO] [59/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160713-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:55,930 [    INFO] [60/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170322-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:55,972 [    INFO] [61/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:56,091 [    INFO] [62/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170616-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:56,450 [    INFO] [63/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:56,493 [    INFO] [64/376] sub-Isis/sub-Isis_ses-post-MPTP-I-181016-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:56,558 [    INFO] [65/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:56,731 [    INFO] [66/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190131-7_ecephys.nwb: 2 issues
+2026-12-13 04:05:57,187 [    INFO] [67/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:57,325 [    INFO] [68/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190118-6_ecephys.nwb: 2 issues
+2026-12-13 04:05:57,427 [    INFO] [69/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190122-6_ecephys.nwb: 2 issues
+2026-12-13 04:05:57,540 [    INFO] [70/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:57,821 [    INFO] [71/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160707-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:57,904 [    INFO] [72/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160617-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:57,991 [    INFO] [73/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170518-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:58,071 [    INFO] [74/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160701-3_ecephys.nwb: 2 issues
+2026-12-13 04:05:58,569 [    INFO] [75/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-4_ecephys.nwb: 2 issues
+2026-12-13 04:05:58,679 [    INFO] [76/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170320-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:58,852 [    INFO] [77/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160624-2_ecephys.nwb: 2 issues
+2026-12-13 04:05:59,026 [    INFO] [78/376] sub-Isis/sub-Isis_ses-post-MPTP-I-181026-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:59,156 [    INFO] [79/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-5_ecephys.nwb: 2 issues
+2026-12-13 04:05:59,288 [    INFO] [80/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-5_ecephys.nwb: 2 issues
+2026-12-13 04:05:59,433 [    INFO] [81/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-1_ecephys.nwb: 2 issues
+2026-12-13 04:05:59,572 [    INFO] [82/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160615-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:00,123 [    INFO] [83/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190124-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:00,127 [    INFO] [84/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160706-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:00,201 [    INFO] [85/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:00,377 [    INFO] [86/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170526-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:00,530 [    INFO] [87/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160629-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:00,620 [    INFO] [88/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170322-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:00,753 [    INFO] [89/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:01,008 [    INFO] [90/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:01,528 [    INFO] [91/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170404-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:01,636 [    INFO] [92/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:01,884 [    INFO] [93/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160719-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:01,900 [    INFO] [94/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170620-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:02,028 [    INFO] [95/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190130-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:02,121 [    INFO] [96/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160708-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:02,266 [    INFO] [97/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170525-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:02,439 [    INFO] [98/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160705-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:02,947 [    INFO] [99/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160623-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:03,047 [    INFO] [100/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160713-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:03,196 [    INFO] [101/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-7_ecephys.nwb: 2 issues
+2026-12-13 04:06:03,473 [    INFO] [102/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160818-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:03,571 [    INFO] [103/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:03,611 [    INFO] [104/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160627-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:03,724 [    INFO] [105/376] sub-Isis/sub-Isis_ses-post-MPTP-I-181024-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:03,828 [    INFO] [106/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160628-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:04,339 [    INFO] [107/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160621-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:04,492 [    INFO] [108/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:04,516 [    INFO] [109/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170404-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:04,844 [    INFO] [110/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170317-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:04,990 [    INFO] [111/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:05,110 [    INFO] [112/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:05,232 [    INFO] [113/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160621-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:05,265 [    INFO] [114/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160714-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:05,609 [    INFO] [115/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170324-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:05,909 [    INFO] [116/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:05,996 [    INFO] [117/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160629-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:06,162 [    INFO] [118/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160624-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:06,312 [    INFO] [119/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190122-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:06,717 [    INFO] [120/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170321-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:06,833 [    INFO] [121/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170517-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:06,923 [    INFO] [122/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160616-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:07,019 [    INFO] [123/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170324-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:07,296 [    INFO] [124/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170317-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:07,426 [    INFO] [125/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160628-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:07,565 [    INFO] [126/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170616-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:07,821 [    INFO] [127/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160627-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:08,071 [    INFO] [128/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170620-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:08,250 [    INFO] [129/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160621-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:08,304 [    INFO] [130/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160622-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:08,566 [    INFO] [131/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170615-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:08,724 [    INFO] [132/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190128-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:08,797 [    INFO] [133/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170519-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:08,908 [    INFO] [134/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:09,139 [    INFO] [135/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170525-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:09,425 [    INFO] [136/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170615-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:09,609 [    INFO] [137/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170616-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:09,719 [    INFO] [138/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:09,892 [    INFO] [139/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170522-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:10,082 [    INFO] [140/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190124-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:10,249 [    INFO] [141/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160701-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:10,363 [    INFO] [142/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160629-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:10,471 [    INFO] [143/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160705-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:10,770 [    INFO] [144/376] sub-Isis/sub-Isis_ses-post-MPTP-I-181022-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:11,086 [    INFO] [145/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170523-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:11,092 [    INFO] [146/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170531-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:11,315 [    INFO] [147/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170407-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:11,366 [    INFO] [148/376] sub-Isis/sub-Isis_ses-post-MPTP-I-190129-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:11,641 [    INFO] [149/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160701-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:11,807 [    INFO] [150/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160718-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:11,849 [    INFO] [151/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170324-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:12,122 [    INFO] [152/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-170623-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:12,408 [    INFO] [153/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160620-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:12,589 [    INFO] [154/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160622-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:12,671 [    INFO] [155/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160705-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:12,829 [    INFO] [156/376] sub-Isis/sub-Isis_ses-pre-MPTP-I-160630-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:13,018 [    INFO] [157/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:13,238 [    INFO] [158/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170104-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:13,310 [    INFO] [159/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170301-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:13,457 [    INFO] [160/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:13,770 [    INFO] [161/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161114-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:13,943 [    INFO] [162/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170224-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:14,001 [    INFO] [163/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161227-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:14,193 [    INFO] [164/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170224-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:14,347 [    INFO] [165/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:14,615 [    INFO] [166/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:14,784 [    INFO] [167/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170308-7_ecephys.nwb: 2 issues
+2026-12-13 04:06:14,907 [    INFO] [168/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:15,062 [    INFO] [169/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170126-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:15,278 [    INFO] [170/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140723-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:15,382 [    INFO] [171/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140815-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:15,553 [    INFO] [172/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:15,673 [    INFO] [173/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-8_ecephys.nwb: 2 issues
+2026-12-13 04:06:15,925 [    INFO] [174/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:16,145 [    INFO] [175/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170127-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:16,298 [    INFO] [176/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170222-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:16,395 [    INFO] [177/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170215-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:16,605 [    INFO] [178/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-150324-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:16,721 [    INFO] [179/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161219-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:16,896 [    INFO] [180/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140627-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:16,976 [    INFO] [181/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161220-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:17,280 [    INFO] [182/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:17,556 [    INFO] [183/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:17,695 [    INFO] [184/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170112-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:17,761 [    INFO] [185/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-150325-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:17,958 [    INFO] [186/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140605-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:18,073 [    INFO] [187/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-8_ecephys.nwb: 2 issues
+2026-12-13 04:06:18,281 [    INFO] [188/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161219-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:18,362 [    INFO] [189/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:18,561 [    INFO] [190/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170106-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,036 [    INFO] [191/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,094 [    INFO] [192/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140731-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,165 [    INFO] [193/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,261 [    INFO] [194/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-9_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,370 [    INFO] [195/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161128-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,597 [    INFO] [196/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,731 [    INFO] [197/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170215-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:19,960 [    INFO] [198/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170105-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:20,417 [    INFO] [199/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-150311-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:20,514 [    INFO] [200/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-150323-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:20,585 [    INFO] [201/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:20,675 [    INFO] [202/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170207-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:20,884 [    INFO] [203/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:20,959 [    INFO] [204/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:21,201 [    INFO] [205/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170201-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:21,324 [    INFO] [206/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170217-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:21,840 [    INFO] [207/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140604-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:21,982 [    INFO] [208/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:22,032 [    INFO] [209/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170302-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:22,068 [    INFO] [210/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:22,263 [    INFO] [211/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170301-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:22,325 [    INFO] [212/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:22,490 [    INFO] [213/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:22,636 [    INFO] [214/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170203-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:23,185 [    INFO] [215/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170124-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:23,263 [    INFO] [216/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170113-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:23,449 [    INFO] [217/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170113-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:23,595 [    INFO] [218/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-10_ecephys.nwb: 2 issues
+2026-12-13 04:06:23,745 [    INFO] [219/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:23,796 [    INFO] [220/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170127-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:23,912 [    INFO] [221/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:24,008 [    INFO] [222/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161219-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:24,522 [    INFO] [223/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170310-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:24,688 [    INFO] [224/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170131-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:24,770 [    INFO] [225/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140604-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:24,998 [    INFO] [226/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:25,129 [    INFO] [227/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140909-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:25,379 [    INFO] [228/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:25,385 [    INFO] [229/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140521-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:25,610 [    INFO] [230/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:25,891 [    INFO] [231/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:26,069 [    INFO] [232/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:26,113 [    INFO] [233/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170201-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:26,356 [    INFO] [234/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-7_ecephys.nwb: 2 issues
+2026-12-13 04:06:26,555 [    INFO] [235/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140723-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:26,693 [    INFO] [236/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170208-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:26,828 [    INFO] [237/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140520-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:27,025 [    INFO] [238/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161118-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:27,238 [    INFO] [239/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:27,473 [    INFO] [240/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140627-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:27,570 [    INFO] [241/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170109-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:27,716 [    INFO] [242/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-8_ecephys.nwb: 2 issues
+2026-12-13 04:06:27,875 [    INFO] [243/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140828-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:28,074 [    INFO] [244/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:28,195 [    INFO] [245/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140710-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:28,346 [    INFO] [246/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161227-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:28,625 [    INFO] [247/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:28,912 [    INFO] [248/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170301-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:28,989 [    INFO] [249/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170126-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:29,215 [    INFO] [250/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140721-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:29,219 [    INFO] [251/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:29,429 [    INFO] [252/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170112-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:29,597 [    INFO] [253/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:29,658 [    INFO] [254/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:29,914 [    INFO] [255/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:30,241 [    INFO] [256/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170313-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:30,357 [    INFO] [257/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170203-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:30,512 [    INFO] [258/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140707-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:30,602 [    INFO] [259/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161122-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:30,810 [    INFO] [260/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170111-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:30,938 [    INFO] [261/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:31,076 [    INFO] [262/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:31,310 [    INFO] [263/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161118-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:31,587 [    INFO] [264/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:31,709 [    INFO] [265/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161223-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:31,974 [    INFO] [266/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-7_ecephys.nwb: 2 issues
+2026-12-13 04:06:32,048 [    INFO] [267/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140815-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:32,204 [    INFO] [268/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:32,274 [    INFO] [269/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170208-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:32,495 [    INFO] [270/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140521-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:32,625 [    INFO] [271/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170123-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,031 [    INFO] [272/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-7_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,124 [    INFO] [273/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,378 [    INFO] [274/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170105-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,520 [    INFO] [275/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161118-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,659 [    INFO] [276/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-8_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,685 [    INFO] [277/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161228-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,826 [    INFO] [278/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:33,988 [    INFO] [279/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:34,623 [    INFO] [280/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170302-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:34,629 [    INFO] [281/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140710-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:34,709 [    INFO] [282/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140731-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:34,934 [    INFO] [283/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161123-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:35,134 [    INFO] [284/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161129-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:35,219 [    INFO] [285/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:35,374 [    INFO] [286/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161223-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:35,452 [    INFO] [287/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170313-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:35,972 [    INFO] [288/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170206-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:36,080 [    INFO] [289/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:36,242 [    INFO] [290/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-9_ecephys.nwb: 2 issues
+2026-12-13 04:06:36,315 [    INFO] [291/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:36,535 [    INFO] [292/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-150303-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:36,566 [    INFO] [293/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170113-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:36,733 [    INFO] [294/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140701-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:36,833 [    INFO] [295/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140813-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:37,349 [    INFO] [296/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:37,553 [    INFO] [297/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140909-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:37,601 [    INFO] [298/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:37,756 [    INFO] [299/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:37,861 [    INFO] [300/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:37,956 [    INFO] [301/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170310-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:38,097 [    INFO] [302/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140514-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:38,212 [    INFO] [303/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170208-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:38,702 [    INFO] [304/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170206-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:38,856 [    INFO] [305/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161121-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:39,022 [    INFO] [306/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:39,151 [    INFO] [307/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161222-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:39,224 [    INFO] [308/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-7_ecephys.nwb: 2 issues
+2026-12-13 04:06:39,299 [    INFO] [309/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161123-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:39,403 [    INFO] [310/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:39,575 [    INFO] [311/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170126-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:40,101 [    INFO] [312/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140520-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:40,187 [    INFO] [313/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161129-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:40,307 [    INFO] [314/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161114-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:40,480 [    INFO] [315/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170308-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:40,595 [    INFO] [316/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140710-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:40,712 [    INFO] [317/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170224-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:40,827 [    INFO] [318/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140902-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:41,111 [    INFO] [319/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170227-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:41,490 [    INFO] [320/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140828-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:41,647 [    INFO] [321/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170227-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:41,729 [    INFO] [322/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140815-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:41,786 [    INFO] [323/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170202-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:41,946 [    INFO] [324/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140627-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:42,258 [    INFO] [325/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:42,286 [    INFO] [326/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170106-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:42,436 [    INFO] [327/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170227-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:42,864 [    INFO] [328/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-150318-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:42,982 [    INFO] [329/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140813-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:43,091 [    INFO] [330/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161228-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:43,278 [    INFO] [331/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170202-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:43,563 [    INFO] [332/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140903-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:43,574 [    INFO] [333/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170109-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:43,806 [    INFO] [334/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170302-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:43,910 [    INFO] [335/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140813-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:44,223 [    INFO] [336/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140707-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:44,397 [    INFO] [337/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:44,458 [    INFO] [338/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170207-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:44,590 [    INFO] [339/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140513-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:44,964 [    INFO] [340/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140521-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:45,107 [    INFO] [341/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140604-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:45,227 [    INFO] [342/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170222-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:45,257 [    INFO] [343/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170310-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:45,586 [    INFO] [344/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170308-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:45,769 [    INFO] [345/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161122-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:45,875 [    INFO] [346/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161121-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:45,981 [    INFO] [347/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140605-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:46,283 [    INFO] [348/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:46,480 [    INFO] [349/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:46,551 [    INFO] [350/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140611-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:46,807 [    INFO] [351/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140525-6_ecephys.nwb: 2 issues
+2026-12-13 04:06:46,912 [    INFO] [352/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-7_ecephys.nwb: 2 issues
+2026-12-13 04:06:47,153 [    INFO] [353/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161122-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:47,252 [    INFO] [354/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170104-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:47,387 [    INFO] [355/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140617-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:47,576 [    INFO] [356/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161117-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:47,882 [    INFO] [357/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140609-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:47,972 [    INFO] [358/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-9_ecephys.nwb: 2 issues
+2026-12-13 04:06:48,165 [    INFO] [359/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140629-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:48,233 [    INFO] [360/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170203-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:48,518 [    INFO] [361/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-141111-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:48,590 [    INFO] [362/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:48,745 [    INFO] [363/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161128-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:48,926 [    INFO] [364/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170201-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:49,393 [    INFO] [365/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170306-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:49,401 [    INFO] [366/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140511-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:49,573 [    INFO] [367/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140612-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:49,616 [    INFO] [368/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140512-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:49,895 [    INFO] [369/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140731-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:50,074 [    INFO] [370/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161220-5_ecephys.nwb: 2 issues
+2026-12-13 04:06:50,115 [    INFO] [371/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-150311-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:50,288 [    INFO] [372/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-161117-3_ecephys.nwb: 2 issues
+2026-12-13 04:06:50,634 [    INFO] [373/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140725-4_ecephys.nwb: 2 issues
+2026-12-13 04:06:50,854 [    INFO] [374/376] sub-Gaia/sub-Gaia_ses-post-MPTP-G-170127-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:50,876 [    INFO] [375/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140524-1_ecephys.nwb: 2 issues
+2026-12-13 04:06:50,931 [    INFO] [376/376] sub-Gaia/sub-Gaia_ses-pre-MPTP-G-140728-2_ecephys.nwb: 2 issues
+2026-12-13 04:06:51,967 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 1128
+By severity:
+  ERROR: 752
+  INFO: 376
+By validator:
+  dandi: 376
+  pynwb: 376
+  nwbinspector: 376
+By standard:
+  N/A: 752
+  DANDI-LAYOUT: 376
+2026-12-13 04:06:51,968 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.05.31Z-3932.log
+dandi validate exited with 1
+=== Summarizing results ===
+2026-12-13 04:06:52,708 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-04.06.52Z-85565.log
+=== Writing results ===
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
+run(ok): /home/runner/work/000948/000948/derivatives/capsules/pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0 (dataset) [apptainer exec --cleanenv code/envs/dand...]
+add(ok): derivatives/validation.jsonl (file)
+add(ok): derivatives/validation_summary.txt (file)
+add(ok): sourcedata/000948/dandiset.yaml (file)
+save(ok): . (dataset)
+action summary:
+  add (ok: 3)
+  get (notneeded: 5)
+  run (ok: 1)
+  save (ok: 1)
+2026-12-13T04:06:58+0000 [INFO    ] con-duct: Summary:
+Exit Code: 0
+Command: datalad containers-run --container-name dandi-validation --explicit --message pipeline-dandi+validate_tag-d0.82.0s0.14.0n0.7.2p4.2.0h6.2.0b3.1.1v0.13.0: dandi validate (streaming) of Dandiset 000948 (draft) --input ./code/run.sh --input ./code/run_steps.py --input ./code/pipeline-dandi+validate_desc-default_parameters.json --input ./sourcedata/assets.jsonld --output ./sourcedata/000948 --output ./derivatives bash './code/run.sh' '.' '000948' './code/pipeline-dandi+validate_desc-default_parameters.json' 'https://dandiarchive.s3.amazonaws.com/dandisets/000948/draft/dandiset.yaml?versionId=BD1R7jpEyReoDwXj_dBty_r9BYLjwBZK'
+Log files location: ./logs/duct_
+Wall Clock Time: 93.275 sec
+Memory Peak Usage (RSS): 3.2 GB
+Memory Average Usage (RSS): 2.4 GB
+Virtual Memory Peak Usage (VSZ): 22.0 TB
+Virtual Memory Average Usage (VSZ): 13.3 TB
+Memory Peak Percentage: 17.20%
+Memory Average Percentage: 13.00%
+CPU Peak Usage: 475.60%
+Average CPU Usage: 178.45%
+

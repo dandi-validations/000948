@@ -1,0 +1,152 @@
+'@context': https://raw.githubusercontent.com/dandi/schema/master/releases/0.6.7/context.json
+about:
+- identifier: http://purl.obolibrary.org/obo/UBERON_0001925
+  name: ventral lateral nucleus of thalamus
+  schemaKey: Anatomy
+access:
+- schemaKey: AccessRequirements
+  status: dandi:EmbargoedAccess
+assetsSummary:
+  numberOfBytes: 0
+  numberOfFiles: 0
+  schemaKey: AssetsSummary
+citation: Kase, Daisuke; Han, Yan; Zimnik, Andrew; Schwab, Bettina; Codianni, Marcello;
+  Rubin, Jonathan; Rosenbaum, Robert; Turner, Robert (2024) Single-Unit Activity from
+  Ventrolateral Thalamus of Macaques During Reaching (Version draft) [Data set]. DANDI
+  archive. https://dandiarchive.org/dandiset/000948/draft
+contributor:
+- awardNumber: 1 R01 NS 117058-01
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- awardNumber: 1 R01 NS 070865-01A1
+  includeInCitation: false
+  name: National Institutes of Health (NIH)
+  roleName:
+  - dcite:Funder
+  schemaKey: Organization
+- email: daisuke.kase@pitt.edu
+  identifier: 0000-0002-3837-162X
+  includeInCitation: true
+  name: Kase, Daisuke
+  roleName:
+  - dcite:Author
+  - dcite:ContactPerson
+  - dcite:DataCollector
+  schemaKey: Person
+- includeInCitation: true
+  name: Han, Yan
+  roleName:
+  - dcite:DataCollector
+  schemaKey: Person
+- includeInCitation: true
+  name: Zimnik, Andrew
+  roleName:
+  - dcite:Author
+  - dcite:DataCollector
+  schemaKey: Person
+- identifier: 0000-0003-1428-4836
+  includeInCitation: true
+  name: Schwab, Bettina
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Codianni, Marcello
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- identifier: 0000-0002-1513-1551
+  includeInCitation: true
+  name: Rubin, Jonathan
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- includeInCitation: true
+  name: Rosenbaum, Robert
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+- email: rturner@pitt.edu
+  identifier: 0000-0002-6074-4365
+  includeInCitation: true
+  name: Turner, Robert
+  roleName:
+  - dcite:Author
+  schemaKey: Person
+dateCreated: '2024-03-30T15:14:37.086421+00:00'
+description: 'This dataset contains continuous wide-band recordings of single-unit
+  activity from ventrolateral nucleus of the thalamus (VLa and VLp) and the arm-related
+  regions of primary motor cortex, including sulcus (M1-S) and gyrus (M1-G) subregions,
+  in monkeys performing a choice reaction time reaching task. Small numbers of recordings
+  were also obtained from supplementary motor area (SMA), external globus pallidus
+  (GPe), the thalamic reticular nucleus (RTN), striatum (STR) and the region between
+  RTN and VL thalamus (R-V). It contains data from two monkeys before and after the
+  administration of MPTP (1-methyl-4-phenyl-1,2,3,6-tetrahydropyridine), which induces
+  Parkinsonism. The neuronal activity was recorded using 16-contact linear probes
+  (0.5–1.0 MΩ, V-probe, Plexon) or glass-insulated tungsten microelectrodes (0.5–1.5
+  MΩ, Alpha Omega). The neuronal data were amplified (4×, 2 Hz–7.5 kHz) and digitized
+  at 24.414 kHz (approx., 16-bit resolution; Tucker Davis Technologies). The neuronal
+  data were high-pass filtered (Fpass: 200 Hz, Matlab FIRPM) and thresholded, and
+  candidate action potentials were sorted into clusters in principal components space
+  (Off-line Sorter, Plexon).
+
+
+  The recordings for subject Isis before the administration of MPTP (pre-MPTP) were
+  collected by Daisuke Kase.
+
+  The recordings for subject Isis after the administration of MPTP (post-MPTP) were
+  collected by Yan Han (韩妍).
+
+  The recordings for subject Gaia (pre-MPTP,  post-MPTP) from 2015 were collected
+  by Andrew J. Zimnik.
+
+  The recordings for subject Gaia (pre-MPTP,  post-MPTP) from 2016-2017 were also
+  collected by Daisuke Kase.'
+ethicsApproval: []
+id: DANDI:000948/draft
+identifier: DANDI:000948
+keywords:
+- extracellular electrophysiology
+- single-unit activity
+- ventrolateral thalamus
+- macaque
+- reaching
+license:
+- spdx:CC-BY-4.0
+manifestLocation:
+- https://api.dandiarchive.org/api/dandisets/000948/versions/draft/assets/
+name: Single-Unit Activity from Ventrolateral Thalamus of Macaques During Reaching
+protocol: []
+relatedResource:
+- identifier: https://doi.org/10.1371/journal.pbio.3000829
+  name: Neural activity during a simple reaching task in macaques is counter to gating
+    and rebound in basal ganglia-thalamic communication
+  relation: dcite:IsDescribedBy
+  repository: PLOS Biology
+  resourceType: dcite:JournalArticle
+  schemaKey: Resource
+  url: https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3000829
+- identifier: https://doi.org/10.1101/2023.09.08.556120
+  name: Detecting rhythmic spiking through the power spectra of point process model
+    residuals
+  relation: dcite:IsDescribedBy
+  repository: bioRxiv
+  resourceType: dcite:Preprint
+  schemaKey: Resource
+  url: https://www.biorxiv.org/content/10.1101/2023.09.08.556120v2
+- identifier: 000947
+  name: Single-Unit Activity from Internal Globus Pallidus of Macaques During Reaching
+  relation: dcite:IsSupplementTo
+  resourceType: dcite:Dataset
+  schemaKey: Resource
+  url: https://dandiarchive.org/dandiset/000947/draft
+repository: https://dandiarchive.org
+schemaKey: Dandiset
+schemaVersion: 0.6.7
+studyTarget: []
+url: https://dandiarchive.org/dandiset/000948/draft
+version: draft
+wasGeneratedBy: []
